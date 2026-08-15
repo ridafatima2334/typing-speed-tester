@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Speed Test</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Panel -->
+    <div class="left-panel">
+
+        <h1>⌨️ TypeMaster</h1>
+
+        <div class="paragraph-card">
+            <h3>Paragraph</h3>
+            <p id="paragraph">
+                Success does not come from what you do occasionally. It comes from what you do consistently every day with dedication and hard work.
+            </p>
+        </div>
+
+        <div class="stats">
+
+            <div class="card">
+                <h4>⏱ Time</h4>
+                <span id="time">60</span>
+            </div>
+
+            <div class="card">
+                <h4>⚡ WPM</h4>
+                <span id="wpm">0</span>
+            </div>
+
+            <div class="card">
+                <h4>🎯 Accuracy</h4>
+                <span id="accuracy">0%</span>
+            </div>
+
+            <div class="card">
+                <h4>❌ Mistakes</h4>
+                <span id="mistakes">0</span>
+            </div>
+
+        </div>
+
+        <div class="buttons">
+            <button onclick="startTest()">Start Test</button>
+            <button onclick="resetTest()">Reset</button>
+        </div>
+
+    </div>
+
+    <!-- Notebook -->
+    <div class="right-panel">
+
+        <div class="notebook">
+
+            <textarea
+                id="input"
+                placeholder="Start typing here..."
+            ></textarea>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
